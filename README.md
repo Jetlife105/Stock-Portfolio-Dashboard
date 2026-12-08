@@ -112,9 +112,9 @@ before being incorporated into the application.
 
 ## Project Management
 
-Jira Project: To be added
+Jira Project: https://csp-team-kv3uc8bd.atlassian.net/jira/software/projects/SPT/boards/2/backlog?atlOrigin=eyJpIjoiZmNiYTgxNTkxM2M2NDRhMTk2ZWVmYTM1ZTk1YzA0YmMiLCJwIjoiaiJ9
 
-Confluence Space: To be added
+Confluence Space: https://csp-team-kv3uc8bd.atlassian.net/wiki/x/AYAM
 
 ## Project Status
 
